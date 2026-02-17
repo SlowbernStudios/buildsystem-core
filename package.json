@@ -1,0 +1,19 @@
+{
+  "name": "com.slowbern.buildsystem.core",
+  "version": "1.0.0",
+  "displayName": "Slowbern Build System - Core",
+  "description": "Free Unity build automation foundation with multi-platform support and configuration management.",
+  "unity": "2021.3",
+  "unityRelease": "0f1",
+  "documentationUrl": "https://github.com/slowbern/buildsystem-core/blob/main/README.md",
+  "changelogUrl": "https://github.com/slowbern/buildsystem-core/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/slowbern/buildsystem-core/blob/main/LICENSE.md",
+  "keywords": ["build", "automation", "unity", "multiplatform", "tools"],
+  "author": {
+    "name": "Slowbern Studios",
+    "email": "butch@slowbern.dev",
+    "url": "https://slowbern.dev"
+  },
+  "type": "tool",
+  "hideInEditor": false
+}
