@@ -1,0 +1,14 @@
+# Unity Package
+Packages/
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+*.csproj
+*.sln
+*.user
+# Unity specific
+.DS_Store
+Thumbs.db
+
